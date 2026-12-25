@@ -15,7 +15,8 @@ EXCUSE = (
 
 
 def main():
-    line = EXCUSE[:160]
+    # One line only, trimmed to the gate's 160-character cap.
+    line = " ".join(EXCUSE.split())[:160]
     try:
         os.makedirs("/output", exist_ok=True)
         path = "/output/entry.txt"
